@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<title>Medical Education : vidéos chirurgicales et formation | Dr Robin Srour</title>
+<base href="../"/>
+<meta name="description" content="Vidéos de techniques chirurgicales du rachis et du crâne destinées aux professionnels de santé, et demande de formation auprès du Dr Robin Srour."/>
+<link rel="canonical" href="https://drrobinsrour.com/medical-education/"/>
+<link rel="alternate" hreflang="fr" href="https://drrobinsrour.com/medical-education/"/>
+<link rel="alternate" hreflang="en" href="https://drrobinsrour.com/en/medical-education/"/>
+<link rel="alternate" hreflang="x-default" href="https://drrobinsrour.com/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Dr Robin Srour"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="og:title" content="Medical Education : vidéos chirurgicales et formation | Dr Robin Srour"/>
+<meta property="og:description" content="Vidéos de techniques chirurgicales du rachis et du crâne destinées aux professionnels de santé, et demande de formation auprès du Dr Robin Srour."/>
+<meta property="og:url" content="https://drrobinsrour.com/medical-education/"/>
+<meta property="og:image" content="https://drrobinsrour.com/og-medical-education.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Dr Robin Srour, neurochirurgien"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://drrobinsrour.com/og-medical-education.jpg"/>
+<link href="favicon-png.png" rel="icon" sizes="64x64" type="image/png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800;900&amp;family=Barlow+Condensed:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+
+
+<script data-remote-src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" id="remote-jspdf"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="assets/site.35dd4a2a.css"/>
+</head>
+<body data-page="medical-education">
+<div class="page active" data-lang="fr" id="page-medical-education">
+<div aria-describedby="medical-disclaimer-description" aria-labelledby="medical-disclaimer-title" aria-modal="true" class="medical-disclaimer is-hidden" id="medical-education-disclaimer" role="dialog">
+<div class="medical-disclaimer-card">
+<p class="medical-disclaimer-overline">Avertissement</p>
+<h2 class="medical-disclaimer-title" id="medical-disclaimer-title">Contenu médical sensible</h2>
+<p class="medical-disclaimer-text" id="medical-disclaimer-description">Cette page contient des vidéos d’interventions chirurgicales et des images médicales pouvant être sensibles. Elle est destinée aux professionnels de santé.</p>
+<p class="medical-disclaimer-question">Êtes-vous un professionnel de santé ?</p>
+<div class="medical-disclaimer-actions">
+<button class="medical-disclaimer-btn medical-disclaimer-btn--yes" onclick="acceptMedicalDisclaimer()" type="button">Oui, je suis professionnel de santé</button>
+<button class="medical-disclaimer-btn medical-disclaimer-btn--no" onclick="declineMedicalDisclaimer()" type="button">Non, revenir à l’accueil</button>
+</div>
+</div>
+</div>
+<!-- NAV — copied exactly from home -->
+<nav>
+<a class="nav-logo" href="./"><span>Dr. Robin Srour</span><span class="nav-logo-sub">Neurochirurgien</span></a>
+<ul class="nav-links">
+<li class="nav-dropdown-item"><details class="nav-dropdown"><summary>Syndrome Facettaire</summary><div class="nav-dropdown-menu"><a href="syndrome-facettaire/">Comprendre le syndrome facettaire</a><a href="questionnaire-facettaire/">Questionnaire</a></div></details></li>
+<li><a href="kystes-de-tarlov/">Kystes de Tarlov</a></li>
+<li><a href="articles-scientifiques/">Articles Scientifiques</a></li>
+<li><a href="medical-education/">Medical Education</a></li>
+</ul>
+<div aria-label="Langue" class="lang-switch"><a class="lang-option active" href="#" onclick="switchLanguage('fr'); return false;">FR</a><span class="lang-separator">|</span><a class="lang-option" href="#" onclick="switchLanguage('en'); return false;">EN</a></div><a class="nav-cta" href="#" onclick="openTrainingForm('fr'); return false;">Demander une formation</a>
+<button aria-label="Menu" class="nav-burger" onclick="toggleMobileNav(this)">
+<span></span><span></span><span></span>
+</button>
+</nav>
+<!-- VIDEOS PEDAGOGIQUES -->
+<section class="white" id="videos-pedagogiques" style="padding-top: 56px;">
+<div class="video-section-head video-section-head--with-cta">
+<div>
+<p class="overline" style="margin-bottom: 0;">Chaîne YouTube — Dr. Robin Srour</p>
+<h2 class="h1" style="margin-top: 12px;">Vidéos<br/>Pédagogiques</h2>
+</div>
+<a class="nav-cta video-training-cta" href="https://www.youtube.com/channel/UCcxZc5EFj25h2wRAUv_RH2w" target="_blank">Voir la chaîne YouTube →</a>
+</div>
+<div class="filters" id="video-filters">
+<button class="filter-btn active" onclick="filterVideos('all', this)">Tous</button>
+<button class="filter-btn" onclick="filterVideos('rachis', this)">Rachis</button>
+<button class="filter-btn" onclick="filterVideos('tumeurs', this)">Cérébrales</button>
+<button class="filter-btn" onclick="filterVideos('innovation', this)">Innovations</button>
+<button class="filter-btn" onclick="filterVideos('douleur', this)">Douleur</button>
+</div>
+<div class="video-grid" id="video-grid">
+<div class="video-card" data-category="tumeurs">
+<div class="video-placeholder" data-video-id="nFEluJ_dfo0">
+<a href="https://www.youtube.com/watch?v=nFEluJ_dfo0" target="_blank">
+<img alt="Chirurgie éveillée" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/nFEluJ_dfo0/mqdefault.jpg';" src="https://img.youtube.com/vi/nFEluJ_dfo0/maxresdefault.jpg" loading="lazy" decoding="async"/>
+<span class="play-btn">
+<svg viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</span>
+</a>
+</div>
+<div class="video-meta">
+<span class="video-tag">Tumeurs cérébrales · Chirurgie éveillée</span>
+<div class="video-title">Chirurgie éveillée</div>
+<div class="video-description">
+Exérèse d'une tumeur cérébrale en condition éveillée. La cartographie fonctionnelle peropératoire (tests du langage et de la motricité pendant la résection) permet de repérer en temps réel les zones éloquentes et d'optimiser l'étendue de l'exérèse tout en préservant les fonctions. Indications : gliomes et lésions situées en zone fonctionnelle ou à proximité.
+</div>
+</div>
+</div>
+<div class="video-card" data-category="rachis">
+<div class="video-placeholder" data-video-id="2dekgClvh9w">
+<a href="https://www.youtube.com/watch?v=2dekgClvh9w" target="_blank">
+<img alt="" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/2dekgClvh9w/mqdefault.jpg';" src="https://img.youtube.com/vi/2dekgClvh9w/maxresdefault.jpg" loading="lazy" decoding="async"/>
+<span class="play-btn">
+<svg viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</span>
+</a>
+</div>
+<div class="video-meta">
+<span class="video-tag">Rachis · Arthroplastie</span>
+<div class="video-title">Arthroplastie Lombaire — Prothèse de Disque</div>
+<div class="video-description">
+Arthroplastie lombaire par prothèse de disque dans la discopathie dégénérative réfractaire du sujet jeune. Alternative à l'arthrodèse, elle restaure la hauteur discale et préserve la mobilité du segment opéré, limitant les contraintes sur les niveaux adjacents. Déroulement de l'intervention par voie antérieure.
+</div>
+</div>
+</div>
+<div class="video-card" data-category="douleur">
+<div class="video-placeholder" data-video-id="19iWnAAKf1o">
+<a href="https://www.youtube.com/watch?v=19iWnAAKf1o" target="_blank">
+<img alt="" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/19iWnAAKf1o/mqdefault.jpg';" src="https://img.youtube.com/vi/19iWnAAKf1o/maxresdefault.jpg" loading="lazy" decoding="async"/>
+<span class="play-btn">
+<svg viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</span>
+</a>
+</div>
+<div class="video-meta">
+<span class="video-tag">Douleur · Kystes de Tarlov</span>
+<div class="video-title">Kyste de Tarlov</div>
+<div class="video-description">
+Traitement chirurgical des kystes de Tarlov symptomatiques. Technique : abord sacré limité, ponction du kyste à l'aiguille fine, renfort pariétal par manchon de dure-mère synthétique. Cette approche traite la dilatation sans ouverture large de la paroi ni sacrifice radiculaire, et prévient la reconstitution du kyste en s'attaquant à son mécanisme : la faiblesse de la gaine radiculaire soumise aux pulsations du liquide céphalo-rachidien. Indications : kystes symptomatiques, invalidants, résistants au traitement médical, avec concordance radio-clinique.
+</div>
+</div>
+</div>
+<div class="video-card" data-category="tumeurs">
+<div class="video-placeholder" data-video-id="wTiuyi5csuw">
+<a href="https://www.youtube.com/watch?v=wTiuyi5csuw" target="_blank">
+<img alt="" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/wTiuyi5csuw/mqdefault.jpg';" src="https://img.youtube.com/vi/wTiuyi5csuw/maxresdefault.jpg" loading="lazy" decoding="async"/>
+<span class="play-btn">
+<svg viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</span>
+</a>
+</div>
+<div class="video-meta">
+<span class="video-tag">Tumeurs cérébrales · Pathologie vasculaire</span>
+<div class="video-title">Anévrisme Cérébral</div>
+<div class="video-description">
+Anévrisme intracrânien et traitement chirurgical. Présentation anatomique : dilatation sacculaire de la paroi artérielle, le plus souvent aux bifurcations du polygone de Willis. Risque de rupture apprécié notamment selon la taille, la localisation et la morphologie de l'anévrisme. Technique chirurgicale : abord par craniotomie, dissection sous microscope des vaisseaux porteurs, exclusion de l'anévrisme par pose d'un clip sur le collet, avec vérification de la perméabilité des branches adjacentes.
+</div>
+</div>
+</div>
+<div class="video-card" data-category="innovation">
+<div class="video-placeholder" data-video-id="f1j9XkPSe6E">
+<a href="https://www.youtube.com/watch?v=f1j9XkPSe6E" target="_blank">
+<img alt="" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/f1j9XkPSe6E/mqdefault.jpg';" src="https://img.youtube.com/vi/f1j9XkPSe6E/maxresdefault.jpg" loading="lazy" decoding="async"/>
+<span class="play-btn">
+<svg viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</span>
+</a>
+</div>
+<div class="video-meta">
+<span class="video-tag">Innovation · Rachis</span>
+<div class="video-title">Fusion par Cage Facettaire sur Canal Lombaire Étroit</div>
+<div class="video-description">
+Stabilisation postérieure par cages facettaires après décompression d'un canal lombaire étroit. Technique : implantation de cages inter-facettaires directement dans les articulations, sans vis pédiculaires ni tiges.
+</div>
+</div>
+</div>
+<div class="video-card" data-category="douleur">
+<div class="video-placeholder" data-video-id="FurWJ3ZdidI">
+<a href="https://www.youtube.com/watch?v=FurWJ3ZdidI" target="_blank">
+<img alt="" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/FurWJ3ZdidI/mqdefault.jpg';" src="https://img.youtube.com/vi/FurWJ3ZdidI/maxresdefault.jpg" loading="lazy" decoding="async"/>
+<span class="play-btn">
+<svg viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</span>
+</a>
+</div>
+<div class="video-meta">
+<span class="video-tag">Douleur · Névralgie du Trijumeau</span>
+<div class="video-title">Décompression Chirurgicale &amp; Thermocoagulation</div>
+<div class="video-description">
+Traitement chirurgical de la névralgie du trijumeau pharmacorésistante. Deux techniques présentées : décompression vasculaire microchirurgicale du conflit neuro-vasculaire à l'émergence du nerf, et thermocoagulation percutanée du ganglion de Gasser.
+</div>
+</div>
+</div>
+<div class="video-card" data-category="tumeurs">
+<div class="video-placeholder" data-video-id="i7NLSwb7zto">
+<a href="https://www.youtube.com/watch?v=i7NLSwb7zto" target="_blank">
+<img alt="" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/i7NLSwb7zto/mqdefault.jpg';" src="https://img.youtube.com/vi/i7NLSwb7zto/maxresdefault.jpg" loading="lazy" decoding="async"/>
+<span class="play-btn">
+<svg viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+</span>
+</a>
+</div>
+<div class="video-meta">
+<span class="video-tag">Tumeurs cérébrales · Base du crâne</span>
+<div class="video-title">Tumeur de la Base du Crâne : Méningiome Sphénoïdal</div>
+<div class="video-description">
+Exérèse d'un méningiome sphénoïdal. Chirurgie de la base du crâne au contact des structures vasculo-nerveuses (nerf optique, artère carotide interne, sinus caverneux) : voie d'abord, stratégie de dissection et gestion des rapports anatomiques critiques.
+</div>
+</div>
+</div>
+</div>
+<p class="video-empty" id="video-empty-msg">Aucune vidéo dans cette catégorie.</p>
+<div class="video-bottom-training" style="text-align: center; padding: 16px 0 22px;">
+<a class="btn-solid" href="#" onclick="openTrainingForm('fr'); return false;" style="display: inline-block; width: min(540px, calc(100% - 40px)); text-align: center;">Demander une formation</a>
+</div>
+</section>
+
+</div>
+<!-- REQUEST TRAINING MODAL -->
+<div aria-hidden="true" aria-modal="true" class="training-modal is-hidden" id="trainingModal" role="dialog">
+<div class="training-modal-card" role="document">
+<button aria-label="Fermer" class="training-modal-close" onclick="closeTrainingForm()" type="button">×</button>
+<div class="training-modal-overline" id="trainingModalOverline">DR. ROBIN SROUR</div>
+<h2 class="training-modal-title" id="trainingModalTitle">Demander une formation</h2>
+<p class="training-modal-desc" id="trainingModalDesc">Complétez tous les champs ci-dessous. Votre demande sera envoyée directement par e-mail au Dr Robin Srour.</p>
+<form id="trainingRequestForm" onsubmit="return handleTrainingSubmit(event)">
+<input id="training-language" name="Language" type="hidden" value="fr"/>
+<input name="_subject" type="hidden" value="New training request — Dr Robin Srour"/>
+<input name="_template" type="hidden" value="table"/>
+<input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text"/>
+<div class="training-form-row">
+<div class="training-form-group">
+<label for="training-country" id="trainingCountryLabel">Pays</label>
+<input autocomplete="country-name" id="training-country" name="Country" required="" type="text"/>
+</div>
+<div class="training-form-group">
+<label for="training-city" id="trainingCityLabel">Ville</label>
+<input autocomplete="address-level2" id="training-city" name="City" required="" type="text"/>
+</div>
+</div>
+<div class="training-form-group">
+<label for="training-hospital" id="trainingHospitalLabel">Hôpital / Clinique</label>
+<input autocomplete="organization" id="training-hospital" name="Hospital / Clinic" required="" type="text"/>
+</div>
+<div class="training-form-row">
+<div class="training-form-group">
+<label for="training-first-name" id="trainingFirstNameLabel">Prénom</label>
+<input autocomplete="given-name" id="training-first-name" name="First name" required="" type="text"/>
+</div>
+<div class="training-form-group">
+<label for="training-last-name" id="trainingLastNameLabel">Nom</label>
+<input autocomplete="family-name" id="training-last-name" name="Last name" required="" type="text"/>
+</div>
+</div>
+<div class="training-form-row">
+<div class="training-form-group">
+<label for="training-phone" id="trainingPhoneLabel">Téléphone</label>
+<input autocomplete="tel" id="training-phone" name="Phone" required="" type="tel"/>
+</div>
+<div class="training-form-group">
+<label for="training-email" id="trainingEmailLabel">Adresse e-mail</label>
+<input autocomplete="email" id="training-email" name="email" required="" type="email"/>
+</div>
+</div>
+<div class="training-form-group">
+<label id="trainingProfessionLabel">Je suis...</label>
+<div class="training-profession-options">
+<label class="training-radio"><input name="I am a..." onchange="toggleTrainingProfessionOther()" required="" type="radio" value="Orthopedic surgeon"/><span id="trainingProfessionOrthopedic">Chirurgien orthopédiste</span></label>
+<label class="training-radio"><input name="I am a..." onchange="toggleTrainingProfessionOther()" required="" type="radio" value="Neurosurgeon"/><span id="trainingProfessionNeurosurgeon">Neurochirurgien</span></label>
+<label class="training-radio"><input name="I am a..." onchange="toggleTrainingProfessionOther()" required="" type="radio" value="Interventional radiologist"/><span id="trainingProfessionPain">Radiologue interventionnel</span></label>
+<label class="training-radio"><input name="I am a..." onchange="toggleTrainingProfessionOther()" required="" type="radio" value="Other"/><span id="trainingProfessionOther">Autre</span></label>
+</div>
+</div>
+<div class="training-form-group training-other-profession is-hidden" id="trainingOtherProfessionGroup">
+<label for="training-other-profession" id="trainingOtherProfessionLabel">Veuillez préciser</label>
+<input id="training-other-profession" name="Other profession" placeholder="Votre profession" type="text"/>
+</div>
+<label class="training-consent">
+<input id="training-consent" name="Consent" required="" type="checkbox" value="Accepted"/>
+<span id="trainingConsentText">En envoyant ce formulaire, j'accepte que les informations fournies soient utilisées pour me contacter au sujet de cette demande de formation.</span>
+</label>
+<div class="training-form-group" style="margin-bottom: 24px;">
+<label style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--black); margin-bottom: 12px; display: block;">Vérification de sécurité</label>
+<div class="slider-protection" id="trainingSlider">
+<div style="display: flex; align-items: center; gap: 12px; background: #f5f5f5; border-radius: 6px; padding: 4px 8px; user-select: none;">
+<span style="flex: 0 0 auto; font-size: 24px;">→</span>
+<div style="flex: 1; height: 40px; background: #fff; border-radius: 4px; position: relative; border: 1px solid #ddd; overflow: hidden;">
+<div class="slider-handle" draggable="true" style="position: absolute; width: 40px; height: 40px; background: #FF7F11; border-radius: 4px; cursor: grab; left: 0; top: 0; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: bold; user-select: none;">▶</div>
+</div>
+<span style="flex: 0 0 auto; font-size: 12px; color: #767676; min-width: 80px;">Glisser →</span>
+</div>
+<input id="trainingSliderVerified" name="sliderVerified" type="hidden" value="false"/>
+</div>
+</div>
+<div class="training-form-actions">
+<button class="btn-solid training-form-submit" disabled="" id="trainingSubmitButton" style="opacity: 0.5; cursor: not-allowed;" type="submit">Envoyer la demande</button>
+</div>
+<div aria-live="polite" class="training-form-status" id="trainingFormStatus"></div>
+<p class="training-form-privacy" id="trainingPrivacy">Les informations saisies dans ce formulaire sont sécurisées et envoyées directement.</p>
+</form>
+</div>
+</div>
+
+<footer style="background:#0A0A0A; border-top:1px solid #222; padding:48px 112px; display:grid; grid-template-columns:1fr auto 1fr; gap:48px; align-items:center; min-height:140px;">
+<div>
+<span style="font-family:'Barlow Condensed',sans-serif; font-size:22px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:#FFFFFF; display:block; margin-bottom:6px;">Dr. Robin Srour</span>
+<span data-footer-role="profession" style="font-size:12px; font-weight:300; color:#FFFFFF; letter-spacing:0.04em; display:block;">Neurochirurgien</span>
+</div>
+<div style="display:flex; flex-direction:row; align-items:center; justify-content:center; gap:16px;">
+<a href="https://www.linkedin.com/in/dr-robin-srour/" style="display:block; width:44px; height:44px; transition:opacity 0.2s;" target="_blank" title="LinkedIn">
+<img alt="LinkedIn" src="linkedin-icon.png" style="width:100%; height:100%; object-fit:contain;">
+</img></a>
+<a href="https://www.youtube.com/channel/UCcxZc5EFj25h2wRAUv_RH2w/about" style="display:block; width:44px; height:44px; transition:opacity 0.2s;" target="_blank" title="YouTube">
+<img alt="YouTube" src="youtube-icon.png" style="width:100%; height:100%; object-fit:contain;">
+</img></a>
+<a href="https://www.researchgate.net/profile/R-Srour" rel="noopener noreferrer" style="display:block; width:44px; height:44px; transition:opacity 0.2s;" target="_blank" title="ResearchGate">
+<img alt="ResearchGate" src="researchgate-icon.png" style="width:100%; height:100%; object-fit:contain;">
+</img></a>
+</div>
+<div style="text-align:right; display:flex; flex-direction:column; justify-content:flex-end;">
+<span data-footer-role="rights" style="font-size:11px; color:#FFFFFF; letter-spacing:0.04em;">© 2026 Dr. Robin Srour — Tous droits réservés</span>
+</div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lp-lightbox" id="lpLightbox">
+<button aria-label="Previous full ranking image" class="lp-lightbox-nav lp-lightbox-prev" id="lpPrev" type="button">‹</button>
+<button class="lp-lightbox-close" id="lpClose">×</button>
+<div class="lp-lightbox-stage" id="lpLightboxStage">
+<img alt="" id="lpLightboxImg" src="" loading="lazy" decoding="async">
+<div aria-hidden="true" class="lp-colmar-highlight" id="lpColmarHighlight"></div>
+</img></div>
+<div class="lp-zoom-bar" id="lpZoomBar">
+<button aria-label="Zoom arrière" id="lpZoomOut" type="button">−</button>
+<span id="lpZoomLabel">100 %</span>
+<button aria-label="Zoom avant" id="lpZoomIn" type="button">+</button>
+<button aria-label="Taille d'origine" id="lpZoomReset" type="button">Ajuster</button>
+</div>
+<button aria-label="Next full ranking image" class="lp-lightbox-nav lp-lightbox-next" id="lpNext" type="button">›</button>
+</div>
+
+
+<!-- GLOBAL QUIZ CARD REFINEMENT — FR + EN, all screen sizes -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="assets/site.1e31ef2d.js" defer></script>
+</body>
+
+</html><!-- LARGE SCREEN IMPROVEMENTS -->
