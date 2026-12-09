@@ -8355,5 +8355,32 @@ body.training-modal-open { overflow: hidden; }
   color: var(--black) !important;
 }
 @media (max-width: 768px) {
-  nav > a.nav-cta-rdv { display: none !important; }
+    nav {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    height: 100px !important;
+    align-content: center;
+    row-gap: 2px;
+  }
+  nav .lang-switch { position: static !important; transform: none !important; margin: 0 10px 0 auto !important; order: 1; }
+  nav > .nav-burger { order: 2; }
+  nav::after { content: ""; order: 3; flex-basis: 100%; height: 0; }
+  nav > a.nav-cta-rdv, nav > a.nav-cta:not(.nav-cta-rdv) {
+    order: 4;
+    flex: 1 1 calc(50% - 8px) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 2px 0 0 0 !important;
+    padding: 12px 6px !important;
+    font-size: 10px !important;
+    line-height: 1 !important;
+    letter-spacing: .1em !important;
+  }
+  .page.active { padding-top: 100px !important; }
+  .nav-links.open { top: 100px !important; }
+}
+@media (min-width: 769px) {
+  nav > .nav-links { margin-left: auto !important; margin-right: auto !important; }
 }
