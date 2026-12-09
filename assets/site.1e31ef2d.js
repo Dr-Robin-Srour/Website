@@ -1534,7 +1534,7 @@ function filterArticles(category, btn) {
 
 (function () {
   var states = {};
-  var TOTAL = 6;
+  var TOTAL = 7;
   var STEP = 100 / TOTAL;
   var INTERVAL = 2500;
 
