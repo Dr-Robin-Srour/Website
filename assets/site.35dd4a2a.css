@@ -8383,5 +8383,5 @@ body.training-modal-open { overflow: hidden; }
 }
 @media (min-width: 769px) {
   nav > .nav-links { margin-left: auto !important; margin-right: auto !important; }
-  nav .lang-switch { margin-right: 36px !important; }
+  nav .lang-switch { margin-right: 64px !important; }
 }
