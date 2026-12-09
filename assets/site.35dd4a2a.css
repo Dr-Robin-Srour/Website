@@ -3202,12 +3202,12 @@ video {
 
 .lepoint-carousel {
   display: flex;
-  width: 600%;
+  width: 700%;
   transition: transform 0.7s cubic-bezier(0.77, 0, 0.175, 1);
 }
 
 .lepoint-slide {
-  width: 16.6667%;
+  width: 14.2857%;
   padding: 0;
   background: var(--grey);
   display: flex;
