@@ -8342,3 +8342,15 @@ body.training-modal-open { overflow: hidden; }
     border-radius: 6px !important;
   }
 }
+/* Bouton Prendre rendez-vous (Doctolib) */
+.nav-cta-rdv {
+  background: transparent !important;
+  border: 2px solid #FF7F11;
+  color: #FF7F11 !important;
+  padding: 11px 22px !important;
+  margin-right: 12px;
+}
+.nav-cta-rdv:hover {
+  background: #FF7F11 !important;
+  color: var(--black) !important;
+}
