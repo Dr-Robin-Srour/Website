@@ -8354,3 +8354,6 @@ body.training-modal-open { overflow: hidden; }
   background: #FF7F11 !important;
   color: var(--black) !important;
 }
+@media (max-width: 768px) {
+  nav > a.nav-cta-rdv { display: none !important; }
+}
